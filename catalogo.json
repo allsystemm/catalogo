@@ -102,7 +102,7 @@
         },
         {
             "id": 19,
-            "nombre": "cacaguate tostado natutaral",
+            "nombre": "cacahuate tostado natutaral",
             "descripcion": "cacahuate pregunté por mayoreo",
             "precio": 25.0,
             "unidad": "1/4 kg",
@@ -233,6 +233,6 @@
             "destacado": false
         }
     ],
-    "actualizado": 1795977099044,
+    "actualizado": 1795977158078,
     "version": 1
 }
