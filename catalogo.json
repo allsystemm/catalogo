@@ -205,7 +205,7 @@
             "descripcion": "paprica molida mayoreo y menudeo",
             "precio": 20.0,
             "unidad": "100 g",
-            "categoria": "Semillas",
+            "categoria": "Chiles secos",
             "imagen": "productos/p22_b5197cbc.jpg?v=b5197cbc",
             "disponible": true,
             "destacado": false
@@ -233,6 +233,6 @@
             "destacado": false
         }
     ],
-    "actualizado": 1795977272106,
+    "actualizado": 1795977289677,
     "version": 1
 }
