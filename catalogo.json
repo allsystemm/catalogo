@@ -194,7 +194,7 @@
             "descripcion": "Flor de jamaica seca, ideal para preparar aguas frescas, infusiones y bebidas refrescantes. Excelente opción para negocios de jugos, restaurantes, cocinas y comerciantes que buscan surtir productos de calidad.",
             "precio": 120.0,
             "unidad": "kg",
-            "categoria": "Chiles secos",
+            "categoria": "Otros",
             "imagen": "productos/p12_e4708872.jpg?v=e4708872",
             "disponible": true,
             "destacado": false
@@ -233,6 +233,6 @@
             "destacado": false
         }
     ],
-    "actualizado": 1795977249383,
+    "actualizado": 1795977272106,
     "version": 1
 }
