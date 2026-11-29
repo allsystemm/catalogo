@@ -201,7 +201,7 @@
         },
         {
             "id": 22,
-            "nombre": "Papika molida",
+            "nombre": "Paprika molida",
             "descripcion": "paprica molida mayoreo y menudeo",
             "precio": 20.0,
             "unidad": "100 g",
@@ -233,6 +233,6 @@
             "destacado": false
         }
     ],
-    "actualizado": 1795977158078,
+    "actualizado": 1795977195695,
     "version": 1
 }
