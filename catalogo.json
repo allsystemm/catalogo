@@ -183,7 +183,7 @@
             "descripcion": "Chile seco de sabor intenso y característico, ideal para preparar salsas, adobos, guisos y diferentes recetas de la cocina mexicana. Excelente opción para cocinas, restaurantes, taquerías y negocios de alimentos.",
             "precio": 140.0,
             "unidad": "kg",
-            "categoria": "Otros",
+            "categoria": "Chiles secos",
             "imagen": "productos/p8_050dff2e.jpg?v=050dff2e",
             "disponible": true,
             "destacado": false
@@ -233,6 +233,6 @@
             "destacado": false
         }
     ],
-    "actualizado": 1795977205602,
+    "actualizado": 1795977249383,
     "version": 1
 }
