@@ -13,17 +13,6 @@
     },
     "productos": [
         {
-            "id": 18,
-            "nombre": "ajo #8",
-            "descripcion": "caja de 10 kilos",
-            "precio": 60.0,
-            "unidad": "caja",
-            "categoria": "Ajos",
-            "imagen": "productos/p18_d425e5fb.jpg?v=d425e5fb",
-            "disponible": true,
-            "destacado": false
-        },
-        {
             "id": 4,
             "nombre": "ajo coronas",
             "descripcion": "¿Buscas ajos de calidad para surtir tu negocio? En El Jerezano tenemos ajo en corona, ideal para comerciantes, verdulerías, mercados y distribuidores que buscan un producto de calidad para sus clientes.",
@@ -189,6 +178,17 @@
             "destacado": false
         },
         {
+            "id": 18,
+            "nombre": "mediano",
+            "descripcion": "caja de 10 kilos",
+            "precio": 80.0,
+            "unidad": "caja",
+            "categoria": "Ajos",
+            "imagen": "productos/p18_d425e5fb.jpg?v=d425e5fb",
+            "disponible": true,
+            "destacado": false
+        },
+        {
             "id": 22,
             "nombre": "Paprika molida",
             "descripcion": "paprica molida mayoreo y menudeo",
@@ -222,6 +222,6 @@
             "destacado": false
         }
     ],
-    "actualizado": 1796188590437,
+    "actualizado": 1796792112302,
     "version": 1
 }
