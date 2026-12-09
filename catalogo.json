@@ -83,7 +83,7 @@
             "nombre": "ajos medianos",
             "descripcion": "ajo mediano",
             "precio": 80.0,
-            "unidad": "caja",
+            "unidad": "kg",
             "categoria": "Ajos",
             "imagen": "productos/p18_d425e5fb.jpg?v=d425e5fb",
             "disponible": true,
@@ -222,6 +222,6 @@
             "destacado": false
         }
     ],
-    "actualizado": 1796792290167,
+    "actualizado": 1796850529788,
     "version": 1
 }
