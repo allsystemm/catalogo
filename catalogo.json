@@ -35,6 +35,17 @@
             "destacado": false
         },
         {
+            "id": 6,
+            "nombre": "ajo grande",
+            "descripcion": "¿Buscas ajo grande y de calidad para tu negocio? En El Jerezano tenemos ajo cerrado de número grande, ideal para comerciantes, verdulerías, mercados y distribuidores que buscan ofrecer un producto de excelente presentación.\n✅ Ajo de buen tamaño y calidad. ✅ Excelente presentación para la venta. ✅ Ideal para reventa y distribución. ✅ Precios especiales para compras de mayoreo.",
+            "precio": 100.0,
+            "unidad": "kg",
+            "categoria": "Ajos",
+            "imagen": "productos/p6_6c22e95c.jpg?v=6c22e95c",
+            "disponible": true,
+            "destacado": false
+        },
+        {
             "id": 5,
             "nombre": "ajo negro",
             "descripcion": "El ajo negro se obtiene mediante un proceso de maduración controlada que transforma el ajo tradicional en un producto de color negro, textura suave y sabor dulce, con notas balsámicas.\n🌿 Beneficios del ajo negro: ✅ Contiene compuestos antioxidantes. ✅ Aporta compuestos azufrados derivados del ajo. ✅ Puede contribuir a una alimentación saludable. ✅ Su sabor suave lo hace ideal para incluirlo en diferentes platillos.",
@@ -64,17 +75,6 @@
             "unidad": "kg",
             "categoria": "Ajos",
             "imagen": "productos/p1_5ab2c08b.jpg?v=5ab2c08b",
-            "disponible": true,
-            "destacado": false
-        },
-        {
-            "id": 6,
-            "nombre": "ajos #10",
-            "descripcion": "¿Buscas ajo grande y de calidad para tu negocio? En El Jerezano tenemos ajo cerrado de número grande, ideal para comerciantes, verdulerías, mercados y distribuidores que buscan ofrecer un producto de excelente presentación.\n✅ Ajo de buen tamaño y calidad. ✅ Excelente presentación para la venta. ✅ Ideal para reventa y distribución. ✅ Precios especiales para compras de mayoreo.",
-            "precio": 80.0,
-            "unidad": "kg",
-            "categoria": "Ajos",
-            "imagen": "productos/p6_6c22e95c.jpg?v=6c22e95c",
             "disponible": true,
             "destacado": false
         },
@@ -222,6 +222,6 @@
             "destacado": false
         }
     ],
-    "actualizado": 1796792147525,
+    "actualizado": 1796792186183,
     "version": 1
 }
