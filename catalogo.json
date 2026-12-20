@@ -145,6 +145,17 @@
             "destacado": false
         },
         {
+            "id": 23,
+            "nombre": "chile pasilla",
+            "descripcion": "chile seco pasilla",
+            "precio": 180.0,
+            "unidad": "kg",
+            "categoria": "Chiles secos",
+            "imagen": "productos/p23_5d1cf4af.jpg?v=5d1cf4af",
+            "disponible": true,
+            "destacado": false
+        },
+        {
             "id": 13,
             "nombre": "chile pulla",
             "descripcion": "Chile seco de color rojo intenso, sabor característico y picor pronunciado. Ideal para preparar salsas, adobos, caldos y guisos tradicionales mexicanos. Excelente opción para restaurantes, cocinas y uso doméstico.",
@@ -222,6 +233,6 @@
             "destacado": false
         }
     ],
-    "actualizado": 1796850539214,
+    "actualizado": 1797805136610,
     "version": 1
 }
