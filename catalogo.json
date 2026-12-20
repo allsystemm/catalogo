@@ -101,6 +101,17 @@
             "destacado": false
         },
         {
+            "id": 24,
+            "nombre": "chile ancho",
+            "descripcion": "chile seco ancho",
+            "precio": 180.0,
+            "unidad": "kg",
+            "categoria": "Chiles secos",
+            "imagen": "productos/p24_a8b09863.jpg?v=a8b09863",
+            "disponible": true,
+            "destacado": false
+        },
+        {
             "id": 7,
             "nombre": "Chile guajillo",
             "descripcion": "Chile seco guajillo $130 por mayoreo después de 10 kilos",
@@ -233,6 +244,6 @@
             "destacado": false
         }
     ],
-    "actualizado": 1797805136610,
+    "actualizado": 1797805221473,
     "version": 1
 }
